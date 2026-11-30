@@ -293,3 +293,33 @@ textarea{
         width:100%;
     }
 }
+.about-section{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px 20px;
+}
+
+.about-section h2{
+
+    margin-bottom:15px;
+
+    color:#1f2937;
+}
+
+.about-section p{
+
+    line-height:1.8;
+}
+
+.about-section ul{
+
+    padding-left:25px;
+}
+
+.about-section li{
+
+    margin:10px 0;
+}

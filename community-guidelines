@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Community Guidelines | Humanity Through Community</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <h2>Humanity Through Community</h2>
+
+    <div class="nav-links">
+
+        <a href="../index.html">Home</a>
+
+        <a href="create-post.html">Create Post</a>
+
+        <a href="mentorship.html">Mentorship</a>
+
+        <a href="about.html">About</a>
+
+    </div>
+
+</nav>
+
+<section class="hero">
+
+    <h1>Community Guidelines</h1>
+
+    <p>
+        Our mission is to create a safe, respectful,
+        and supportive community for everyone.
+    </p>
+
+</section>
+
+<section class="guidelines">
+
+    <div class="guideline-card">
+        <h2>Respect Others</h2>
+        <p>
+            Treat all members with kindness, respect,
+            and professionalism.
+        </p>
+    </div>
+
+    <div class="guideline-card">
+        <h2>Support the Community</h2>
+        <p>
+            Encourage positive interactions and help
+            others when possible.
+        </p>
+    </div>
+
+    <div class="guideline-card">
+        <h2>No Harassment</h2>
+        <p>
+            Bullying, harassment, discrimination,
+            and personal attacks are not allowed.
+        </p>
+    </div>
+
+    <div class="guideline-card">
+        <h2>Protect Privacy</h2>
+        <p>
+            Do not share personal information about
+            yourself or others without permission.
+        </p>
+    </div>
+
+    <div class="guideline-card">
+        <h2>Share Constructively</h2>
+        <p>
+            Posts should contribute positively through
+            discussion, advice, opportunities, or support.
+        </p>
+    </div>
+
+    <div class="guideline-card">
+        <h2>Build Community</h2>
+        <p>
+            Help create an environment where everyone
+            feels welcome and valued.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        Humanity Through Community © 2026
+    </p>
+
+</footer>
+
+</body>
+
+</html>

@@ -42,50 +42,46 @@
         Share a story, opportunity, question,
         act of kindness, or advice.
     </p>
+<form id="postForm">
 
-    <form>
+    <label>Title</label>
+    <input
+        type="text"
+        id="postTitle"
+        placeholder="Enter post title"
+        required>
 
-        <label>Title</label>
+    <label>Category</label>
 
-        <input
-            type="text"
-            placeholder="Enter post title">
+    <select id="postCategory">
 
-        <label>Category</label>
+        <option>Advice</option>
+        <option>Support</option>
+        <option>Opportunity</option>
+        <option>Success Story</option>
+        <option>Acts of Kindness</option>
+        <option>Events</option>
 
-        <select>
+    </select>
 
-            <option>Advice</option>
+    <label>Your Post</label>
 
-            <option>Support</option>
+    <textarea
+        id="postContent"
+        rows="8"
+        placeholder="Write your post..."
+        required></textarea>
 
-            <option>Opportunity</option>
+    <button type="submit">
 
-            <option>Success Story</option>
+        Publish Post
 
-            <option>Acts of Kindness</option>
+    </button>
 
-            <option>Events</option>
-
-        </select>
-
-        <label>Your Post</label>
-
-        <textarea
-            rows="8"
-            placeholder="Write your message here...">
-        </textarea>
-
-        <button type="submit">
-
-            Publish Post
-
-        </button>
-
-    </form>
+</form>
 
 </section>
 
 </body>
-
+<script src="../script.js"></script>
 </html>

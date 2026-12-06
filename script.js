@@ -1,20 +1,19 @@
-const form =
-document.getElementById("postForm");
+const form = document.getElementById("postForm");
 
-if(form){
+if (form) {
 
-    form.addEventListener("submit",function(event){
+    form.addEventListener("submit", function (e) {
 
-        event.preventDefault();
+        e.preventDefault();
 
         const title =
-        document.getElementById("postTitle").value;
+            document.getElementById("postTitle").value;
 
         const category =
-        document.getElementById("postCategory").value;
+            document.getElementById("postCategory").value;
 
         const content =
-        document.getElementById("postContent").value;
+            document.getElementById("postContent").value;
 
         const post = {
 
@@ -24,11 +23,10 @@ if(form){
 
         };
 
-        let posts =
-
-        JSON.parse(
-            localStorage.getItem("posts")
-        ) || [];
+        const posts =
+            JSON.parse(
+                localStorage.getItem("posts")
+            ) || [];
 
         posts.push(post);
 
@@ -37,9 +35,39 @@ if(form){
             JSON.stringify(posts)
         );
 
-        alert("Post saved!");
+        alert("Post Created!");
 
         form.reset();
+
+    });
+
+}
+
+const feed =
+    document.getElementById("feedContainer");
+
+if (feed) {
+
+    const posts =
+        JSON.parse(
+            localStorage.getItem("posts")
+        ) || [];
+
+    posts.forEach(post => {
+
+        feed.innerHTML += `
+
+        <div class="feed-post">
+
+            <h3>${post.category}</h3>
+
+            <h4>${post.title}</h4>
+
+            <p>${post.content}</p>
+
+        </div>
+
+        `;
 
     });
 

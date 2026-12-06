@@ -678,3 +678,21 @@ button:hover{
 
     color:#ff8c00;
 }
+.comments{
+
+    margin-top:20px;
+}
+
+.comments textarea{
+
+    width:100%;
+
+    min-height:80px;
+
+    margin-bottom:10px;
+}
+
+.comments button{
+
+    width:auto;
+}

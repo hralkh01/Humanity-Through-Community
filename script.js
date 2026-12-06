@@ -72,3 +72,36 @@ if (feed) {
     });
 
 }
+const searchInput =
+document.getElementById("searchInput");
+
+if (searchInput) {
+
+    searchInput.addEventListener("keyup", () => {
+
+        const filter =
+        searchInput.value.toLowerCase();
+
+        const posts =
+        document.querySelectorAll(".feed-post");
+
+        posts.forEach(post => {
+
+            const text =
+            post.innerText.toLowerCase();
+
+            if (text.includes(filter)) {
+
+                post.style.display = "block";
+
+            } else {
+
+                post.style.display = "none";
+
+            }
+
+        });
+
+    });
+
+}

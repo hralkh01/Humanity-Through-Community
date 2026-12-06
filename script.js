@@ -105,3 +105,38 @@ if (searchInput) {
     });
 
 }
+const filterButtons =
+document.querySelectorAll(".filter-btn");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const category =
+        button.dataset.category;
+
+        const posts =
+        document.querySelectorAll(".feed-post");
+
+        posts.forEach(post => {
+
+            if(
+                category === "all" ||
+                post.dataset.category === category
+            ){
+
+                post.style.display =
+                "block";
+
+            }else{
+
+                post.style.display =
+                "none";
+
+            }
+
+        });
+
+    });
+
+});

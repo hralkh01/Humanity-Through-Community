@@ -140,3 +140,15 @@ filterButtons.forEach(button => {
     });
 
 });
+const darkButton =
+document.getElementById("darkModeBtn");
+
+if(darkButton){
+
+    darkButton.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark-mode");
+
+    });
+
+}

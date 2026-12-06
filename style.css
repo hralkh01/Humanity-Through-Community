@@ -640,3 +640,41 @@ button:hover{
 
     margin:5px;
 }
+.dark-mode{
+
+    background:#121212;
+
+    color:white;
+}
+
+.dark-mode nav{
+
+    background:#000;
+}
+
+.dark-mode .hero{
+
+    background:#1f1f1f;
+}
+
+.dark-mode .feed-post,
+.dark-mode .post,
+.dark-mode .stat-card,
+.dark-mode .mentor-card,
+.dark-mode .resource-card,
+.dark-mode .category-card,
+.dark-mode .volunteer-card,
+.dark-mode .event-card{
+
+    background:#2a2a2a;
+
+    color:white;
+}
+
+.dark-mode .hero h1,
+.dark-mode .community-feed h2,
+.dark-mode .about-section h2,
+.dark-mode .guideline-card h2{
+
+    color:#ff8c00;
+}

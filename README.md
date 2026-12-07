@@ -19,7 +19,19 @@ Dark Mode
 Responsive Design
 
 # Screenshots
+
 # Homepage
+
+![Homepage](assets/screenshots/homepage.png)
 
 # Mentorship
 
+![Mentorship](assets/screenshots/mentorship.png)
+
+# Opportunities
+
+![Opportunities](assets/screenshots/opportunities.png)
+
+# Volunteer
+
+![Volunteer](assets/screenshots/volunteer.png)

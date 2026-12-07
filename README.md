@@ -20,18 +20,18 @@ Responsive Design
 
 # Screenshots
 
-# Homepage
+## Homepage
 
 ![Homepage](assets/screenshots/homepage.png)
 
-# Mentorship
+## Mentorship
 
 ![Mentorship](assets/screenshots/mentorship.png)
 
-# Opportunities
+## Opportunities
 
 ![Opportunities](assets/screenshots/opportunities.png)
 
-# Volunteer
+## Volunteer & Service
 
 ![Volunteer](assets/screenshots/volunteer.png)

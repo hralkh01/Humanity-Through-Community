@@ -1,14 +1,25 @@
 # Humanity-Through-Community
-Connecting people through shared experiences.
+Connecting people through shared experiences, support, mentorship, and meaningful community engagement.
 
-Unofficial platform designed to help people build meaningful connections through advice, support, opportunities and community engagement.
+# Overview
 
-Features:
-Discussions
-Student Support
-Advice
-Resources
-Peer Connections
+Humanity Through Community is a community web platform designed to help students connect, share advice, discover opportunities, participate in volunteer service, and support one another through meaningful conversations.
 
-Status:
-Currently in active development
+# Features
+Community Feed
+Post Creation
+Search Functionality
+Category Filtering
+Mentorship Program
+Volunteer & Service Opportunities
+Community Events
+Resource Center
+User Profiles
+Dark Mode
+Responsive Design
+
+# Screenshots
+# Homepage
+
+# Mentorship
+

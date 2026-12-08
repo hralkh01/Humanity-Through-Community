@@ -35,3 +35,43 @@ Responsive Design
 ## Volunteer & Service
 
 ![Volunteer](assets/screenshots/volunteer.png)
+
+# Future Improvements
+User Authentication
+Real-Time Comments
+Database Integration
+Messaging System
+Mobile Application
+
+# What I Learned
+Git and GitHub workflows
+Project planning using GitHub Issues
+Responsive web design
+JavaScript DOM manipulation
+GitHub Pages deployment
+Community focused software design
+
+# Technologies Used
+# Frontend
+HTML5
+CSS3
+JavaScript
+
+# Development Tools
+Git
+GitHub
+GitHub Projects
+GitHub Issues
+GitHub Pages
+
+# Design
+Responsive Web Design
+Mobile Friendly Layouts
+
+# Features Implemented
+Search Functionality
+Category Filtering
+Dark Mode
+User Profiles
+Community Feed
+Commenting System

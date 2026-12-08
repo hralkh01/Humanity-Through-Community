@@ -61,13 +61,6 @@ Responsive Design
 
 ![Volunteer](assets/screenshots/volunteer.png)
 
-# Future Improvements
-User Authentication
-Real-Time Comments
-Database Integration
-Messaging System
-Mobile Application
-
 # What I Learned
 Managing development with GitHub Issues and Project Boards
 Building responsive web applications
@@ -75,3 +68,10 @@ Organizing a multi-page website structure
 Deploying projects with GitHub Pages
 Implementing search and filtering functionality using JavaScript
 Creating community focused user experiences
+
+# Future Improvements
+User Authentication
+Real-Time Comments
+Database Integration
+Messaging System
+Mobile Application

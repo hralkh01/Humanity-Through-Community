@@ -44,12 +44,12 @@ Messaging System
 Mobile Application
 
 # What I Learned
-Git and GitHub workflows
-Project planning using GitHub Issues
-Responsive web design
-JavaScript DOM manipulation
-GitHub Pages deployment
-Community focused software design
+Managing development with GitHub Issues and Project Boards
+Building responsive web applications
+Organizing a multi-page website structure
+Deploying projects with GitHub Pages
+Implementing search and filtering functionality using JavaScript
+Creating community focused user experiences
 
 # Technologies Used
 # Frontend

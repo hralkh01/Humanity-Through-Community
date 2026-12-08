@@ -5,6 +5,31 @@ Connecting people through shared experiences, support, mentorship, and meaningfu
 
 Humanity Through Community is a community web platform designed to help students connect, share advice, discover opportunities, participate in volunteer service, and support one another through meaningful conversations.
 
+# Technologies Used
+# Frontend
+HTML5
+CSS3
+JavaScript
+
+# Development Tools
+Git
+GitHub
+GitHub Projects
+GitHub Issues
+GitHub Pages
+
+# Design
+Responsive Web Design
+Mobile Friendly Layouts
+
+# Features Implemented
+Search Functionality
+Category Filtering
+Dark Mode
+User Profiles
+Community Feed
+Commenting System
+
 # Features
 Community Feed
 Post Creation
@@ -50,28 +75,3 @@ Organizing a multi-page website structure
 Deploying projects with GitHub Pages
 Implementing search and filtering functionality using JavaScript
 Creating community focused user experiences
-
-# Technologies Used
-# Frontend
-HTML5
-CSS3
-JavaScript
-
-# Development Tools
-Git
-GitHub
-GitHub Projects
-GitHub Issues
-GitHub Pages
-
-# Design
-Responsive Web Design
-Mobile Friendly Layouts
-
-# Features Implemented
-Search Functionality
-Category Filtering
-Dark Mode
-User Profiles
-Community Feed
-Commenting System

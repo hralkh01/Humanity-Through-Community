@@ -71,7 +71,7 @@ Creating community focused user experiences
 
 # Future Improvements
 User Authentication
-Real-Time Comments
+Real Time Comments
 Database Integration
 Messaging System
 Mobile Application
